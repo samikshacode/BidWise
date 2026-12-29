@@ -1,0 +1,5 @@
+Scenario,total_budget,elapsed_time,target_spend,actual_spend,remaining_budget,budget_utilization,pacing_multiplier,status
+Underspending,1000.0,12,500.0,300.0,700.0,30.0,1.5,Underspending
+On Track,1000.0,12,500.0,500.0,500.0,50.0,1.0,On Track
+Overspending,1000.0,12,500.0,800.0,200.0,80.0,0.625,Overspending
+Budget Exhausted,1000.0,12,500.0,1000.0,0.0,100.0,0.0,Budget Exhausted

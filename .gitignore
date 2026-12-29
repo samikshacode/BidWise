@@ -1,0 +1,43 @@
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Large datasets
+data/raw/
+data/processed/
+
+# Unnecessary model binaries
+models/baseline_ctr_model.joblib
+models/xgboost_ctr_model.joblib
+
+# Environment variables and secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Testing cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.log
+*.tmp
